@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Publicar oportunidade — ConectaVoluntário</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar ONG -->
+    <aside class="lg:w-72 lg:min-h-[1024px] bg-surface-container-lowest border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between shrink-0" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="p-6 flex flex-col gap-6">
+        <a href="../index.html" class="flex items-center gap-2.5 text-on-surface">
+          <span class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
+          </span>
+          <span class="font-headline text-title-lg" data-design-text-token="title-lg">ConectaVoluntário</span>
+        </a>
+
+        <nav aria-label="Menu da instituição" class="flex lg:flex-col gap-1.5 overflow-x-auto">
+          <a href="PainelOng.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Visão geral</span>
+          </a>
+          <a href="MinhasOportunidades.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">list_alt</span>
+            <span data-design-text-token="label-lg">Minhas oportunidades</span>
+          </a>
+          <a href="PublicarOportunidade.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-primary-container text-on-primary-container font-body text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Nova oportunidade</span>
+          </a>
+          <a href="PainelOng.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+            <span data-design-text-token="label-lg">Meu perfil</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:block p-6 border-t border-outline-variant">
+        <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Painel Administrativo</p>
+        <p class="font-body text-body-md text-on-surface mt-0.5" data-design-text-token="body-md">Instituto Esperança Verde</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-surface-container-lowest border-b border-outline-variant px-6 py-4 flex items-center justify-between gap-4">
+        <div>
+          <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Instituição conectada</p>
+          <h1 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Instituto Esperança Verde</h1>
+        </div>
+        <a href="../index.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-body text-label-lg transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Sair</span>
+        </a>
+      </header>
+
+      <main class="p-6 lg:p-8 max-w-3xl w-full">
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-8 flex flex-col gap-6">
+          <div class="flex flex-col gap-1.5">
+            <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Publicar nova oportunidade</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Descreva a atividade para atrair voluntários alinhados à sua causa. Campos com <span class="text-error">*</span> são obrigatórios.
+            </p>
+          </div>
+
+          <div id="publish-success" class="hidden rounded-md bg-success-container border border-success p-4 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3 text-on-success-container">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">check_circle</span>
+              <div>
+                <p class="font-body text-label-lg" data-design-text-token="label-lg">Oportunidade publicada com sucesso!</p>
+                <p class="font-body text-body-md" data-design-text-token="body-md">Ela já está visível na sua lista de oportunidades.</p>
+              </div>
+            </div>
+            <a href="MinhasOportunidades.html" class="px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success shrink-0">
+              Ver na lista
+            </a>
+          </div>
+
+          <form id="publish-form" onsubmit="handlePublish(event)" class="grid grid-cols-1 md:grid-cols-2 gap-5" novalidate>
+            <div class="md:col-span-2 flex flex-col gap-1.5">
+              <label for="titulo" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Título da oportunidade <span class="text-error">*</span></label>
+              <input id="titulo" type="text" required placeholder="Ex.: Mutirão de Plantio Urbano" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <span class="error-msg hidden font-body text-label-md text-error">Informe o título da oportunidade.</span>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="categoria" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Categoria <span class="text-error">*</span></label>
+              <select id="categoria" required class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+                <option value>Selecione uma categoria</option>
+                <option value="Saúde">Saúde</option>
+                <option value="Educação">Educação</option>
+                <option value="Meio Ambiente">Meio Ambiente</option>
+                <option value="Animais">Animais</option>
+                <option value="Assistência Social">Assistência Social</option>
+                <option value="Cultura e Esporte">Cultura e Esporte</option>
+              </select>
+              <span class="error-msg hidden font-body text-label-md text-error">Selecione a categoria.</span>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="local" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Local <span class="text-error">*</span></label>
+              <input id="local" type="text" required placeholder="Ex.: Parque Barigui, Curitiba - PR" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <span class="error-msg hidden font-body text-label-md text-error">Informe o local da atividade.</span>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="vagas" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Quantidade de vagas disponíveis <span class="text-error">*</span></label>
+              <input id="vagas" type="number" min="1" required placeholder="Ex.: 10" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <span class="error-msg hidden font-body text-label-md text-error">Informe ao menos 1 vaga.</span>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="data-evento" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Data do evento <span class="text-error">*</span></label>
+              <input id="data-evento" type="date" required class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <span class="error-msg hidden font-body text-label-md text-error">Informe a data do evento.</span>
+            </div>
+
+            <div class="md:col-span-2 flex flex-col gap-1.5">
+              <label for="habilidades-req" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Habilidades necessárias <span class="text-error">*</span></label>
+              <input id="habilidades-req" type="text" required placeholder="Ex.: Disposição para atividades ao ar livre, trabalho em equipe" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <span class="error-msg hidden font-body text-label-md text-error">Informe as habilidades desejadas.</span>
+            </div>
+
+            <div class="md:col-span-2 flex flex-col gap-1.5">
+              <label for="descricao-ativ" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Descrição da atividade <span class="text-error">*</span></label>
+              <textarea id="descricao-ativ" rows="4" required placeholder="Explique o que os voluntários farão, horário de encontro e orientações gerais..." class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20"></textarea>
+              <span class="error-msg hidden font-body text-label-md text-error">Descreva a atividade.</span>
+            </div>
+
+            <div class="md:col-span-2 pt-2 flex flex-wrap items-center justify-end gap-3">
+              <a href="PainelOng.html" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-5 py-2.5 rounded text-on-surface-variant font-body text-label-lg hover:bg-surface-container-low">
+                <span data-design-text-token="label-lg">Cancelar</span>
+              </a>
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Publicar oportunidade</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function handlePublish(e) {
+      e.preventDefault();
+      const form = document.getElementById('publish-form');
+      const fields = form.querySelectorAll('input[required], select[required], textarea[required]');
+      let valid = true;
+
+      fields.forEach(field => {
+        const msg = field.parentElement.querySelector('.error-msg');
+        if (!field.value.trim()) {
+          valid = false;
+          field.classList.add('border-error');
+          field.classList.remove('border-outline-variant');
+          if (msg) msg.classList.remove('hidden');
+        } else {
+          field.classList.remove('border-error');
+          field.classList.add('border-outline-variant');
+          if (msg) msg.classList.add('hidden');
+        }
+      });
+
+      if (valid) {
+        document.getElementById('publish-success').classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+  </script>
+
+
+</body></html>

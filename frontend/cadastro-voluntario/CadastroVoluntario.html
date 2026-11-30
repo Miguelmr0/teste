@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Voluntário — ConectaVoluntário</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col px-6 py-8" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="max-w-2xl w-full mx-auto flex items-center justify-between mb-8">
+      <a href="../index.html" class="inline-flex items-center gap-2 text-on-surface hover:text-primary">
+        <span class="w-8 h-8 rounded-md bg-primary text-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">volunteer_activism</span>
+        </span>
+        <span class="font-headline text-title-lg" data-design-text-token="title-lg">ConectaVoluntário</span>
+      </a>
+      <a href="../login/Login.html" class="inline-flex items-center gap-1 font-body text-label-lg text-primary hover:underline">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">Voltar ao login</span>
+      </a>
+    </header>
+
+    <main class="max-w-2xl w-full mx-auto flex-1">
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-lg p-8 flex flex-col gap-6">
+        <div class="flex flex-col gap-1.5">
+          <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Criar conta de voluntário</h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Preencha seus dados em uma única etapa para explorar e se candidatar às ações sociais.
+          </p>
+        </div>
+
+        <form id="vol-form" onsubmit="handleSubmit(event)" class="grid grid-cols-1 md:grid-cols-2 gap-5" novalidate>
+          <div class="md:col-span-2 flex flex-col gap-1.5">
+            <label for="nome-vol" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Nome completo <span class="text-error">*</span></label>
+            <input id="nome-vol" type="text" required placeholder="Ex.: Mariana Oliveira Santos" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Informe seu nome completo.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="cpf" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">CPF <span class="text-error">*</span></label>
+            <input id="cpf" type="text" required placeholder="000.000.000-00" inputmode="numeric" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-mono text-mono-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Informe seu CPF.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="nascimento" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Data de nascimento <span class="text-error">*</span></label>
+            <input id="nascimento" type="date" required class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Informe sua data de nascimento.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="email-vol" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">E-mail <span class="text-error">*</span></label>
+            <input id="email-vol" type="email" required placeholder="voce@email.com.br" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Informe um e-mail válido.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="senha-vol" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Senha <span class="text-error">*</span></label>
+            <input id="senha-vol" type="password" required placeholder="Mínimo de 8 caracteres" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Crie uma senha.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="telefone-vol" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Telefone <span class="text-error">*</span></label>
+            <input id="telefone-vol" type="tel" required placeholder="(11) 98888-7777" inputmode="tel" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Informe seu telefone.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="cidade" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Cidade <span class="text-error">*</span></label>
+            <input id="cidade" type="text" required placeholder="Ex.: São Paulo, SP" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+            <span class="error-msg hidden font-body text-label-md text-error">Informe sua cidade.</span>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="habilidades" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Habilidades</label>
+            <input id="habilidades" type="text" placeholder="Ex.: Ensino, organização, primeiros socorros" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-2 focus:ring-primary/20">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <label for="disponibilidade" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Disponibilidade</label>
+            <select id="disponibilidade" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20">
+              <option value="Fins de semana">Fins de semana</option>
+              <option value="Dias úteis - Manhã">Dias úteis - Manhã</option>
+              <option value="Dias úteis - Tarde">Dias úteis - Tarde</option>
+              <option value="Dias úteis - Noite">Dias úteis - Noite</option>
+              <option value="Flexível">Flexível</option>
+            </select>
+          </div>
+
+          <div class="md:col-span-2 pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <a href="../login/Login.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg">
+              Já tem conta? Voltar ao login
+            </a>
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Criar conta</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = document.getElementById('vol-form');
+      const fields = form.querySelectorAll('input[required]');
+      let valid = true;
+
+      fields.forEach(field => {
+        const msg = field.parentElement.querySelector('.error-msg');
+        if (!field.value.trim()) {
+          valid = false;
+          field.classList.add('border-error');
+          field.classList.remove('border-outline-variant');
+          if (msg) msg.classList.remove('hidden');
+        } else {
+          field.classList.remove('border-error');
+          field.classList.add('border-outline-variant');
+          if (msg) msg.classList.add('hidden');
+        }
+      });
+
+      if (valid) {
+        window.location.href = '../explorar-oportunidades/ExplorarOportunidades.html';
+      }
+    }
+  </script>
+
+
+</body></html>

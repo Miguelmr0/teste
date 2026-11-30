@@ -1,0 +1,393 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Administrativo da ONG — ConectaVoluntário</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar Administrativa da ONG -->
+    <aside class="lg:w-72 lg:min-h-[1024px] bg-surface-container-lowest border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between shrink-0" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="p-6 flex flex-col gap-6">
+        <div class="flex items-center justify-between gap-2">
+          <a href="PainelOng.html" class="flex items-center gap-2.5 text-on-surface">
+            <span class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
+            </span>
+            <span class="font-headline text-title-lg whitespace-nowrap" data-design-text-token="title-lg">ConectaVoluntário</span>
+          </a>
+        </div>
+
+        <div class="px-3 py-2 rounded-md bg-surface-container-low flex items-center justify-between gap-2">
+          <span class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Ambiente da ONG</span>
+          <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+        </div>
+
+        <nav aria-label="Menu administrativo da ONG" class="flex lg:flex-col gap-1.5 overflow-x-auto">
+          <a href="PainelOng.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-primary-container text-on-primary-container font-body text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Visão geral</span>
+          </a>
+          <a href="MinhasOportunidades.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">list_alt</span>
+            <span data-design-text-token="label-lg">Oportunidades</span>
+          </a>
+          <a href="PublicarOportunidade.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Publicar oportunidade</span>
+          </a>
+          <a href="GerenciarInscricoesOng.html" class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">group</span>
+              <span data-design-text-token="label-lg">Inscrições e voluntários</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-6 h-5 px-1.5 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md tabular-nums">
+              <span data-design-text-token="label-md">12</span>
+            </span>
+          </a>
+          <a href="#perfil-institucional" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+            <span data-design-text-token="label-lg">Perfil e configurações</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-3 p-6 border-t border-outline-variant">
+        <div>
+          <p class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Instituto Esperança Verde</p>
+          <p class="font-mono text-mono-md text-on-surface-variant" data-design-text-token="mono-md">CNPJ 12.345.678/0001-90</p>
+        </div>
+        <a href="../auth/Login.html" class="inline-flex items-center gap-2 font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          <span data-design-text-token="label-lg">Sair do painel</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Área Principal da ONG -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-surface-container-lowest border-b border-outline-variant px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Painel Administrativo</h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Resumo das atividades, oportunidades e aprovações do Instituto Esperança Verde.</p>
+        </div>
+
+        <a href="PublicarOportunidade.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+          <span data-design-text-token="label-lg">Publicar oportunidade</span>
+        </a>
+      </header>
+
+      <main class="p-6 flex-1 flex flex-col gap-8 max-w-6xl w-full">
+        <!-- Indicadores Quantitativos -->
+        <section aria-label="Indicadores da organização" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-body text-label-lg text-on-surface-variant" data-design-text-token="label-lg">Ações publicadas</h2>
+              <span class="w-9 h-9 rounded-md bg-surface-container-low text-on-surface flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">campaign</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">14</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-body text-label-lg text-on-surface-variant" data-design-text-token="label-lg">Ações ativas</h2>
+              <span class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_available</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">5</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-body text-label-lg text-on-surface-variant" data-design-text-token="label-lg">Voluntários</h2>
+              <span class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">86</p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg p-5 flex flex-col justify-between gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <h2 class="font-body text-label-lg text-on-surface-variant" data-design-text-token="label-lg">Pendentes</h2>
+              <span class="w-9 h-9 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pending_actions</span>
+              </span>
+            </header>
+            <p class="font-headline text-headline-lg text-secondary tabular-nums" data-design-text-token="headline-lg">12</p>
+          </article>
+        </section>
+
+        <!-- Fila de Inscrições Aguardando Aprovação -->
+        <section class="flex flex-col gap-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Inscrições aguardando aprovação</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Analise e aprove candidatos para confirmar vagas nas ações abertas.</p>
+            </div>
+            <a href="GerenciarInscricoesOng.html" class="font-body text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Gerenciar todas (12)</span>
+            </a>
+          </div>
+
+          <div class="w-full overflow-x-auto bg-surface-container-lowest border border-outline-variant rounded-lg">
+            <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-surface-container-low border-b border-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-body text-label-md">
+                      <span data-design-text-token="label-md">Voluntário</span>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-body text-label-md">
+                      <span data-design-text-token="label-md">Oportunidade</span>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-body text-label-md">
+                      <span data-design-text-token="label-md">Data da inscrição</span>
+                    </th>
+                    <th scope="col" class="px-5 py-3.5 text-on-surface-variant font-body text-label-md text-right">
+                      <span data-design-text-token="label-md">Ações</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-outline-variant">
+                  <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Lucas Andrade</td>
+                    <td class="px-5 py-4 font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Reflorestamento do Parque da Jaqueira</td>
+                    <td class="px-5 py-4 font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">28/11/2026</td>
+                    <td class="px-5 py-4 text-right">
+                      <div class="inline-flex items-center gap-2">
+                        <button type="button" onclick="this.closest(&#39;tr&#39;).querySelector(&#39;.status-feedback&#39;)?.remove(); this.parentElement.innerHTML=&#39;&lt;span class=\&#39;px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md\&#39;&gt;Aprovado&lt;/span&gt;&#39;" class="px-3 py-1.5 rounded bg-primary text-on-primary font-body text-label-md hover:bg-success transition-colors duration-state-change">
+                          <span data-design-text-token="label-md">Aprovar</span>
+                        </button>
+                        <button type="button" onclick="this.parentElement.innerHTML=&#39;&lt;span class=\&#39;px-3 py-1 rounded-full bg-error-container text-on-error-container font-body text-label-md\&#39;&gt;Recusado&lt;/span&gt;&#39;" class="px-3 py-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-body text-label-md hover:bg-error-container hover:text-on-error-container transition-colors duration-state-change">
+                          <span data-design-text-token="label-md">Recusar</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Beatriz Cavalcanti</td>
+                    <td class="px-5 py-4 font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Mutirão de Educação Ambiental</td>
+                    <td class="px-5 py-4 font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">28/11/2026</td>
+                    <td class="px-5 py-4 text-right">
+                      <div class="inline-flex items-center gap-2">
+                        <button type="button" onclick="this.parentElement.innerHTML=&#39;&lt;span class=\&#39;px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md\&#39;&gt;Aprovado&lt;/span&gt;&#39;" class="px-3 py-1.5 rounded bg-primary text-on-primary font-body text-label-md hover:bg-success transition-colors duration-state-change">
+                          <span data-design-text-token="label-md">Aprovar</span>
+                        </button>
+                        <button type="button" onclick="this.parentElement.innerHTML=&#39;&lt;span class=\&#39;px-3 py-1 rounded-full bg-error-container text-on-error-container font-body text-label-md\&#39;&gt;Recusado&lt;/span&gt;&#39;" class="px-3 py-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-body text-label-md hover:bg-error-container hover:text-on-error-container transition-colors duration-state-change">
+                          <span data-design-text-token="label-md">Recusar</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-surface-container-low transition-colors duration-state-change">
+                    <td class="px-5 py-4 font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Rafael Montenegro</td>
+                    <td class="px-5 py-4 font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Coleta Seletiva na Orla de Boa Viagem</td>
+                    <td class="px-5 py-4 font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">27/11/2026</td>
+                    <td class="px-5 py-4 text-right">
+                      <div class="inline-flex items-center gap-2">
+                        <button type="button" onclick="this.parentElement.innerHTML=&#39;&lt;span class=\&#39;px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md\&#39;&gt;Aprovado&lt;/span&gt;&#39;" class="px-3 py-1.5 rounded bg-primary text-on-primary font-body text-label-md hover:bg-success transition-colors duration-state-change">
+                          <span data-design-text-token="label-md">Aprovar</span>
+                        </button>
+                        <button type="button" onclick="this.parentElement.innerHTML=&#39;&lt;span class=\&#39;px-3 py-1 rounded-full bg-error-container text-on-error-container font-body text-label-md\&#39;&gt;Recusado&lt;/span&gt;&#39;" class="px-3 py-1.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface-variant font-body text-label-md hover:bg-error-container hover:text-on-error-container transition-colors duration-state-change">
+                          <span data-design-text-token="label-md">Recusar</span>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Oportunidades Ativas + Atividades Recentes -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Oportunidades ativas</h2>
+              <a href="MinhasOportunidades.html" class="font-body text-label-lg text-primary hover:underline">
+                <span data-design-text-token="label-lg">Gerenciar oportunidades</span>
+              </a>
+            </div>
+            <div class="divide-y divide-outline-variant">
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Reflorestamento do Parque da Jaqueira</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">06/12/2026 • 14 de 20 vagas preenchidas</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md shrink-0" data-design-text-token="label-md">Ativa</span>
+              </div>
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Mutirão de Educação Ambiental</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">13/12/2026 • 8 de 15 vagas preenchidas</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md shrink-0" data-design-text-token="label-md">Ativa</span>
+              </div>
+              <div class="py-3.5 flex items-center justify-between gap-4">
+                <div>
+                  <h3 class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Coleta Seletiva na Orla de Boa Viagem</h3>
+                  <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">20/12/2026 • 18 de 25 vagas preenchidas</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md shrink-0" data-design-text-token="label-md">Ativa</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-4">
+            <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Atividades recentes</h2>
+            <ul class="flex flex-col gap-3">
+              <li class="flex items-center gap-3">
+                <span class="w-2.5 h-2.5 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+                <div>
+                  <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md"><strong>3 novas inscrições</strong> recebidas em Reflorestamento da Jaqueira.</p>
+                  <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Há 2 horas</p>
+                </div>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-2.5 h-2.5 rounded-full bg-success shrink-0" aria-hidden="true"></span>
+                <div>
+                  <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md"><strong>Participação confirmada</strong> para 12 voluntários na ação do Capibaribe.</p>
+                  <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Ontem, 17h40</p>
+                </div>
+              </li>
+              <li class="flex items-center gap-3">
+                <span class="w-2.5 h-2.5 rounded-full bg-secondary shrink-0" aria-hidden="true"></span>
+                <div>
+                  <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md"><strong>Oportunidade publicada:</strong> Coleta Seletiva na Orla de Boa Viagem.</p>
+                  <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">26/11/2026</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- Gerenciamento de Informações Institucionais da ONG -->
+        <section id="perfil-institucional" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-3">
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Informações institucionais e configurações</h2>
+              <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-body text-label-md" data-design-text-token="label-md">Organização verificada</span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Instituto Esperança Verde • Área: Meio Ambiente • Recife, PE • contato@esperancaverde.org.br
+            </p>
+          </div>
+          <a href="../auth/CadastroOng.html" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-label-lg hover:bg-surface-container-low transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Editar perfil da ONG</span>
+          </a>
+        </section>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,36 @@
+CONECTAVOLUNTÁRIO — COMO EXECUTAR NO VS CODE
+
+REQUISITOS
+- JDK 21 instalado.
+- VS Code.
+- Extensão Extension Pack for Java (recomendado).
+
+1. Abra no VS Code a pasta conectavoluntario (a que contém pom.xml).
+2. No terminal do VS Code, execute:
+   .\mvnw.cmd spring-boot:run
+3. Aguarde a mensagem de inicialização do Spring Boot.
+4. Abra http://localhost:8080 no navegador (o Spring Boot serve o frontend de src/main/resources/static).
+
+DADOS
+- Na primeira execução, o backend cria a pasta dados na raiz de conectavoluntario.
+- Os arquivos voluntarios.txt, instituicoes.txt, oportunidades.txt, candidaturas.txt,
+  participacoes.txt e certificados.txt armazenam registros em JSON Lines (texto).
+- Não apague a pasta dados se quiser preservar os cadastros e oportunidades.
+
+FLUXO BÁSICO PARA TESTAR
+1. Abra frontend/auth/CadastroVoluntario.html e cadastre um voluntário maior de 18 anos.
+2. Abra frontend/auth/CadastroOng.html e cadastre uma ONG.
+3. Faça login em frontend/auth/Login.html escolhendo o perfil correto.
+4. Entre como ONG e publique uma oportunidade.
+5. Saia e entre como voluntário, abra a exploração e consulte oportunidades.
+
+OBSERVAÇÕES IMPORTANTES
+- O login cria tokens em memória. Ao reiniciar o servidor, faça login novamente.
+- A senha é armazenada com hash PBKDF2; não é gravada em texto puro.
+- O backend já grava os cadastros, oportunidades e candidaturas em TXT.
+- Esta é uma primeira integração funcional. Algumas telas ainda possuem conteúdo visual
+  demonstrativo do Stitch; nem todos os botões/indicadores estão ligados à API.
+- O sistema ainda não possui recuperação de senha, upload de imagens, certificados,
+  participação/horas, edição completa de perfis ou autenticação JWT.
+- Para produção, CORS, autenticação, validação de CPF/CNPJ e controle de concorrência
+  dos arquivos precisam de endurecimento adicional.

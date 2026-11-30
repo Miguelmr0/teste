@@ -1,0 +1,1 @@
+{"idInstituicao":1,"razaoSocial":"aaaa","cnpj":"141414141414","email":"contato@gmail.com","senha":"120000:3pY1kAhanmq7Ydxu+G5Mew==:QNUSqtD1oGwsUCAVvWOehBoyU7lv0qPG2q03/A6gn3g=","telefone":"","causaPrincipal":"Meio Ambiente e Sustentabilidade","descricao":"aaaaaa"}

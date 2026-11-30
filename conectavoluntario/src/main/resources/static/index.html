@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ConectaVoluntário — Conectando pessoas a causas reais</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Header -->
+<header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+<div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-2">
+<a class="flex items-center gap-2 text-on-surface shrink-0" href="index.html">
+<span class="w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-primary text-on-primary flex items-center justify-center">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md sm:text-title-lg">volunteer_activism</span>
+</span>
+<span class="font-headline text-title-lg text-on-surface whitespace-nowrap" data-design-text-token="title-lg">ConectaVoluntário</span>
+</a>
+<nav aria-label="Navegação principal" class="hidden md:flex items-center gap-8">
+<a class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" href="#como-funciona">Como funciona</a>
+<a class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" href="#oportunidades">Oportunidades</a>
+<a class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg" href="auth/CadastroOng.html">Para ONGs</a>
+</nav>
+<div class="flex items-center gap-2 sm:gap-3 shrink-0">
+<a class="inline-flex items-center justify-center gap-2 px-3 sm:px-4 py-2 rounded bg-surface-container-lowest border border-outline-variant text-primary font-body text-label-lg whitespace-nowrap hover:bg-surface-container-low transition-colors duration-state-change" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="auth/Login.html">
+<span data-design-text-token="label-lg">Entrar</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-3 sm:px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg whitespace-nowrap hover:bg-success transition-colors duration-state-change" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="auth/CadastroVoluntario.html">
+<span data-design-text-token="label-lg">Cadastre-se</span>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="bg-surface-container-lowest border-b border-outline-variant">
+<div class="max-w-6xl mx-auto px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+<div class="lg:col-span-6 flex flex-col gap-6">
+<h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              Transforme seu tempo em solidariedade real.
+            </h1>
+<p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              O ConectaVoluntário aproxima pessoas dispostas a ajudar de ONGs e instituições sociais que precisam de apoio em educação, saúde, meio ambiente e cuidado comunitário.
+            </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="auth/CadastroVoluntario.html">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">person_add</span>
+<span data-design-text-token="label-lg">Quero ser voluntário</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-surface-container-lowest border border-outline-variant text-primary font-body text-label-lg hover:bg-surface-container-low transition-colors duration-state-change" data-component-id="button-secondary-lg" data-component-type="button" data-component-variant="secondary" href="auth/CadastroOng.html">
+<span aria-hidden="true" class="material-symbols-outlined text-title-lg">domain_add</span>
+<span data-design-text-token="label-lg">Sou uma ONG</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-low">
+<img alt="Voluntários colaborando juntos em ação comunitária" class="w-full h-80 lg:h-96 object-cover" src="img/hero-voluntarios.svg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Como funciona -->
+<section class="max-w-6xl mx-auto px-6 py-12 lg:py-16" id="como-funciona">
+<div class="max-w-2xl mb-10">
+<h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+            Como funciona a plataforma
+          </h2>
+<p class="font-body text-body-lg text-on-surface-variant mt-2 text-pretty" data-design-text-token="body-lg">
+            Um processo simples e transparente para unir quem precisa de ajuda com quem quer contribuir.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+<article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3 h-full">
+<div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+<span aria-hidden="true" class="material-symbols-outlined text-headline-md">how_to_reg</span>
+</div>
+<h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Crie seu cadastro</h3>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Voluntários informam suas habilidades e disponibilidade; ONGs cadastram sua causa e perfil institucional.
+            </p>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3 h-full">
+<div class="w-11 h-11 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span aria-hidden="true" class="material-symbols-outlined text-headline-md">search</span>
+</div>
+<h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Encontre oportunidades</h3>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Filtre ações por categoria ou cidade e consulte os detalhes completos de cada vaga publicada.
+            </p>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col gap-3 h-full">
+<div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center">
+<span aria-hidden="true" class="material-symbols-outlined text-headline-md">handshake</span>
+</div>
+<h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Candidate-se e participe</h3>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Com um clique você demonstra interesse e a instituição recebe seus dados para organizar a ação.
+            </p>
+</article>
+</div>
+</section>
+<!-- Destaque para oportunidades -->
+<section class="bg-surface-container-low border-t border-outline-variant" id="oportunidades">
+<div class="max-w-6xl mx-auto px-6 py-12 lg:py-16">
+<div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+<div>
+<h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Oportunidades em destaque
+              </h2>
+<p class="font-body text-body-md text-on-surface-variant mt-1" data-design-text-token="body-md">
+                Ações abertas que precisam de voluntários nesta semana.
+              </p>
+</div>
+<a class="inline-flex items-center gap-1.5 font-body text-label-lg text-primary hover:underline" href="voluntario/ExplorarOportunidades.html">
+<span data-design-text-token="label-lg">Explorar todas as vagas</span>
+<span aria-hidden="true" class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch" data-cv-list="index-vagas"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant">
+<div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span aria-hidden="true" class="material-symbols-outlined text-title-md text-primary">volunteer_activism</span>
+<span class="font-body text-body-md" data-design-text-token="body-md">ConectaVoluntário — Conectando voluntários e ONGs em todo o Brasil.</span>
+</div>
+<div class="flex items-center gap-6">
+<a class="font-body text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg" href="auth/Login.html">Entrar</a>
+<a class="font-body text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg" href="auth/CadastroVoluntario.html">Seja voluntário</a>
+<a class="font-body text-label-lg text-on-surface-variant hover:text-primary" data-design-text-token="label-lg" href="auth/CadastroOng.html">Cadastrar ONG</a>
+</div>
+</div>
+</footer>
+</div>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,1 @@
+{"idVaga":1,"idInstituicao":1,"idCategoria":1,"tituloVaga":"aaa","local":"aaa","descricao":"aaaa","habilidadesRequeridas":"aaa","vagasLimite":20,"dataEvento":[2200,2,14],"status":"ABERTA"}

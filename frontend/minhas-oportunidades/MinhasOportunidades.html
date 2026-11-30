@@ -1,0 +1,383 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas oportunidades — ConectaVoluntário</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Sidebar ONG -->
+    <aside class="lg:w-72 lg:min-h-[1024px] bg-surface-container-lowest border-b lg:border-b-0 lg:border-r border-outline-variant flex flex-col justify-between shrink-0" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="p-6 flex flex-col gap-6">
+        <a href="../index.html" class="flex items-center gap-2.5 text-on-surface">
+          <span class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
+          </span>
+          <span class="font-headline text-title-lg whitespace-nowrap" data-design-text-token="title-lg">ConectaVoluntário</span>
+        </a>
+
+        <nav aria-label="Menu da instituição" class="flex lg:flex-col gap-1.5 overflow-x-auto">
+          <a href="../painel-ong/PainelOng.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Visão geral</span>
+          </a>
+          <a href="MinhasOportunidades.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded bg-primary-container text-on-primary-container font-body text-label-lg whitespace-nowrap">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">list_alt</span>
+            <span data-design-text-token="label-lg">Minhas oportunidades</span>
+          </a>
+          <a href="../publicar-oportunidade/PublicarOportunidade.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Nova oportunidade</span>
+          </a>
+          <a href="../painel-ong/PainelOng.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">apartment</span>
+            <span data-design-text-token="label-lg">Meu perfil</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="hidden lg:block p-6 border-t border-outline-variant">
+        <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Painel Administrativo</p>
+        <p class="font-body text-body-md text-on-surface mt-0.5" data-design-text-token="body-md">Instituto Esperança Verde</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="bg-surface-container-lowest border-b border-outline-variant px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Instituição conectada</p>
+          <h1 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Instituto Esperança Verde</h1>
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <a href="../publicar-oportunidade/PublicarOportunidade.html" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-primary text-on-primary font-body text-label-lg whitespace-nowrap hover:bg-success transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+            <span data-design-text-token="label-lg">Publicar oportunidade</span>
+          </a>
+          <a href="../index.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-body text-label-lg whitespace-nowrap transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span data-design-text-token="label-lg">Sair</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="p-6 lg:p-8 flex flex-col gap-6 max-w-6xl w-full">
+        <div>
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Minhas oportunidades</h2>
+          <p class="font-body text-body-md text-on-surface-variant mt-1" data-design-text-token="body-md">
+            Visualize, edite os dados ou acompanhe os voluntários interessados em cada vaga publicada.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <!-- Oportunidade 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 h-full">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md" data-design-text-token="label-md">Meio Ambiente</span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md" data-design-text-token="label-md">Aberta</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Mutirão de Plantio Urbano</h3>
+              <div class="flex flex-col gap-2 text-on-surface-variant">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">calendar_today</span>
+                  <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">19/12/2026</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Parque Barigui, Curitiba - PR</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">group</span>
+                  <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">15 vagas disponíveis</span>
+                </div>
+              </div>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex flex-wrap items-center gap-3">
+              <button type="button" onclick="openEditModal(&#39;Mutirão de Plantio Urbano&#39;, &#39;Meio Ambiente&#39;, &#39;15&#39;)" class="flex-1 inline-flex items-center justify-center px-4 py-2 rounded border border-outline-variant text-primary font-body text-label-lg hover:bg-surface-container-low">
+                <span data-design-text-token="label-lg">Ver detalhes</span>
+              </button>
+              <button type="button" onclick="openCandidatesModal(&#39;Mutirão de Plantio Urbano&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success">
+                <span data-design-text-token="label-lg">Ver candidaturas (12)</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Oportunidade 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 h-full">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md" data-design-text-token="label-md">Educação</span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-body text-label-md" data-design-text-token="label-md">Aberta</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Oficina de Horta Comunitária</h3>
+              <div class="flex flex-col gap-2 text-on-surface-variant">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">calendar_today</span>
+                  <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">27/12/2026</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Centro Comunitário Boqueirão, Curitiba - PR</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">group</span>
+                  <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">8 vagas disponíveis</span>
+                </div>
+              </div>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex flex-wrap items-center gap-3">
+              <button type="button" onclick="openEditModal(&#39;Oficina de Horta Comunitária&#39;, &#39;Educação&#39;, &#39;8&#39;)" class="flex-1 inline-flex items-center justify-center px-4 py-2 rounded border border-outline-variant text-primary font-body text-label-lg hover:bg-surface-container-low">
+                <span data-design-text-token="label-lg">Ver detalhes</span>
+              </button>
+              <button type="button" onclick="openCandidatesModal(&#39;Oficina de Horta Comunitária&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success">
+                <span data-design-text-token="label-lg">Ver candidaturas (9)</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Oportunidade 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg p-6 flex flex-col justify-between gap-5 h-full">
+            <div class="flex flex-col gap-3">
+              <header class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md" data-design-text-token="label-md">Meio Ambiente</span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-body text-label-md" data-design-text-token="label-md">Encerrada</span>
+              </header>
+              <h3 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Coleta Seletiva no Parque</h3>
+              <div class="flex flex-col gap-2 text-on-surface-variant">
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">calendar_today</span>
+                  <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">15/11/2026</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                  <span class="font-body text-body-md" data-design-text-token="body-md">Parque Tanguá, Curitiba - PR</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">group</span>
+                  <span class="font-body text-body-md tabular-nums" data-design-text-token="body-md">10 vagas preenchidas</span>
+                </div>
+              </div>
+            </div>
+            <footer class="pt-4 border-t border-outline-variant flex flex-wrap items-center gap-3">
+              <button type="button" onclick="openEditModal(&#39;Coleta Seletiva no Parque&#39;, &#39;Meio Ambiente&#39;, &#39;10&#39;)" class="flex-1 inline-flex items-center justify-center px-4 py-2 rounded border border-outline-variant text-primary font-body text-label-lg hover:bg-surface-container-low">
+                <span data-design-text-token="label-lg">Ver detalhes</span>
+              </button>
+              <button type="button" onclick="openCandidatesModal(&#39;Coleta Seletiva no Parque&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success">
+                <span data-design-text-token="label-lg">Ver candidaturas (7)</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Modal Ver Candidaturas -->
+  <div id="candidates-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-4">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-lg max-w-xl w-full p-6 flex flex-col gap-5">
+      <div class="flex items-center justify-between">
+        <div>
+          <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Voluntários interessados</h3>
+          <p id="candidates-opp-title" class="font-body text-body-md text-on-surface-variant"></p>
+        </div>
+        <button type="button" onclick="document.getElementById(&#39;candidates-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Fechar" class="w-9 h-9 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg">close</span>
+        </button>
+      </div>
+
+      <div class="divide-y divide-outline-variant">
+        <div class="py-3 flex flex-col gap-1">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-title-md text-on-surface">Mariana Oliveira Santos</span>
+            <span class="font-body text-label-md text-primary">Fins de semana</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant">mariana.oliveira@email.com • (11) 98888-7777</p>
+          <p class="font-body text-label-md text-on-surface-variant">Habilidades: Educação ambiental, trabalho em equipe</p>
+        </div>
+        <div class="py-3 flex flex-col gap-1">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-title-md text-on-surface">Lucas Ferreira Almeida</span>
+            <span class="font-body text-label-md text-primary">Flexível</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant">lucas.ferreira@email.com • (41) 99712-4400</p>
+          <p class="font-body text-label-md text-on-surface-variant">Habilidades: Jardinagem, logística de eventos</p>
+        </div>
+        <div class="py-3 flex flex-col gap-1">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-title-md text-on-surface">Camila Rocha Mendes</span>
+            <span class="font-body text-label-md text-primary">Fins de semana</span>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant">camila.rocha@email.com • (41) 99123-8890</p>
+          <p class="font-body text-label-md text-on-surface-variant">Habilidades: Comunicação, recepção de grupos</p>
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <button type="button" onclick="document.getElementById(&#39;candidates-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-5 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success">
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Ver/Editar Detalhes -->
+  <div id="edit-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-center justify-center p-4">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-lg max-w-lg w-full p-6 flex flex-col gap-4">
+      <div class="flex items-center justify-between">
+        <h3 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Editar oportunidade</h3>
+        <button type="button" onclick="document.getElementById(&#39;edit-modal&#39;).classList.add(&#39;hidden&#39;)" aria-label="Fechar" class="w-9 h-9 rounded flex items-center justify-center text-on-surface-variant hover:bg-surface-container-low">
+          <span class="material-symbols-outlined text-title-lg">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-4">
+        <label class="flex flex-col gap-1.5">
+          <span class="font-body text-label-lg text-on-surface">Título</span>
+          <input id="edit-title" type="text" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+        </label>
+        <div class="grid grid-cols-2 gap-4">
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-lg text-on-surface">Categoria</span>
+            <input id="edit-cat" type="text" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+          </label>
+          <label class="flex flex-col gap-1.5">
+            <span class="font-body text-label-lg text-on-surface">Vagas</span>
+            <input id="edit-vagas" type="number" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+          </label>
+        </div>
+        <label class="flex flex-col gap-1.5">
+          <span class="font-body text-label-lg text-on-surface">Status</span>
+          <select class="w-full rounded border border-outline-variant bg-surface-container-lowest px-3.5 py-2 font-body text-body-md text-on-surface">
+            <option value="Aberta">Aberta</option>
+            <option value="Encerrada">Encerrada</option>
+          </select>
+        </label>
+      </div>
+      <div class="pt-2 flex justify-end gap-3">
+        <button type="button" onclick="document.getElementById(&#39;edit-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-4 py-2 rounded text-on-surface-variant font-body text-label-lg hover:bg-surface-container-low">
+          Cancelar
+        </button>
+        <button type="button" onclick="document.getElementById(&#39;edit-modal&#39;).classList.add(&#39;hidden&#39;)" class="px-5 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success">
+          Salvar alterações
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openCandidatesModal(title) {
+      document.getElementById('candidates-opp-title').textContent = title;
+      document.getElementById('candidates-modal').classList.remove('hidden');
+    }
+    function openEditModal(title, cat, vagas) {
+      document.getElementById('edit-title').value = title;
+      document.getElementById('edit-cat').value = cat;
+      document.getElementById('edit-vagas').value = vagas;
+      document.getElementById('edit-modal').classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

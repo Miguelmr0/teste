@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorar Oportunidades — ConectaVoluntário</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Header Voluntário (idêntico ao DashboardVoluntario) -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-8 min-w-0">
+          <a href="DashboardVoluntario.html" class="flex items-center gap-2.5 text-on-surface shrink-0">
+            <span class="w-9 h-9 rounded-md bg-primary text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
+            </span>
+            <span class="font-headline text-title-lg whitespace-nowrap" data-design-text-token="title-lg">ConectaVoluntário</span>
+          </a>
+
+          <nav aria-label="Menu do voluntário" class="hidden md:flex items-center gap-6">
+            <a href="DashboardVoluntario.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change whitespace-nowrap">
+              <span data-design-text-token="label-lg">Início</span>
+            </a>
+            <a href="ExplorarOportunidades.html" aria-current="page" class="font-body text-label-lg text-primary border-b-2 border-primary py-1 whitespace-nowrap">
+              <span data-design-text-token="label-lg">Explorar oportunidades</span>
+            </a>
+            <a href="MinhasInscricoes.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change whitespace-nowrap">
+              <span data-design-text-token="label-lg">Minhas inscrições</span>
+            </a>
+            <a href="PerfilVoluntario.html" class="font-body text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change whitespace-nowrap">
+              <span data-design-text-token="label-lg">Meu perfil</span>
+            </a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-4 shrink-0">
+          <span class="hidden sm:inline font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Olá, <strong class="text-on-surface">Mariana</strong></span>
+          <a href="PerfilVoluntario.html" aria-label="Acessar meu perfil" class="w-9 h-9 rounded-full overflow-hidden border border-outline-variant shrink-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKbEAMHiwC56yP8UPBNnjbQlf0k2Qz3HAlOAevM94NAglSR6Y_AbmVWAqfRzYfmBXcFwtJmXwhefMDsB8UGC84dUivgAPvudmuRjp2nUH88IYZIgNulYXeWIWXYaFYVqKAekrhFYSrtmWqXqyo2C3fOGmbZnhuR9IDb-7tO9Kts5rPD4mvBnxcnbeCPE3_ClPH3zSJ25hP1BumzkyWnIKPEhW8unYXn9YLqgL3IlW4ZYt3w94I1XfQ" alt="Foto de Mariana Oliveira" class="w-full h-full object-cover">
+          </a>
+          <a href="../auth/Login.html" class="inline-flex items-center gap-1.5 font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+            <span class="hidden sm:inline" data-design-text-token="label-lg">Sair</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navegação mobile -->
+      <nav aria-label="Menu do voluntário móvel" class="md:hidden border-t border-outline-variant px-4 py-2 flex items-center gap-4 overflow-x-auto">
+        <a href="DashboardVoluntario.html" class="font-body text-label-md text-on-surface-variant whitespace-nowrap py-1">
+          <span data-design-text-token="label-md">Início</span>
+        </a>
+        <a href="ExplorarOportunidades.html" aria-current="page" class="font-body text-label-md text-primary whitespace-nowrap py-1">
+          <span data-design-text-token="label-md">Explorar</span>
+        </a>
+        <a href="MinhasInscricoes.html" class="font-body text-label-md text-on-surface-variant whitespace-nowrap py-1">
+          <span data-design-text-token="label-md">Minhas inscrições</span>
+        </a>
+        <a href="PerfilVoluntario.html" class="font-body text-label-md text-on-surface-variant whitespace-nowrap py-1">
+          <span data-design-text-token="label-md">Meu perfil</span>
+        </a>
+      </nav>
+    </header>
+
+    <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 flex-1 flex flex-col gap-8">
+      <div class="flex flex-col gap-1">
+        <h1 class="font-headline text-headline-lg-mobile sm:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Explorar oportunidades</h1>
+        <p class="font-body text-body-lg text-on-surface-variant" data-design-text-token="body-lg">Encontre ações abertas por causa, cidade e disponibilidade na Região Metropolitana do Recife.</p>
+      </div>
+
+      <!-- Filtros -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-5 grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+        <div class="md:col-span-2 flex flex-col gap-1.5">
+          <label for="busca-acao" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Buscar ação ou ONG</label>
+          <input id="busca-acao" type="search" placeholder="Ex.: reflorestamento, leitura, Olinda..." class="w-full rounded bg-surface-container-lowest border border-outline-variant px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-primary">
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label for="filtro-causa" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Categoria</label>
+          <select id="filtro-causa" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option>Todas as causas</option>
+            <option>Meio Ambiente</option>
+            <option>Educação</option>
+            <option>Segurança Alimentar</option>
+            <option>Saúde Comunitária</option>
+          </select>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label for="filtro-cidade" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Cidade</label>
+          <select id="filtro-cidade" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-3.5 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-primary">
+            <option>Toda a RMR</option>
+            <option>Recife</option>
+            <option>Olinda</option>
+            <option>Jaboatão dos Guararapes</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- Grade de Oportunidades -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB0SDqgTs5Csbifb4yPf9yqM6tbPtcZqp6EOJhjbytH25GmSjA88kvXA0m4tYVyGnqgYwAK3wgVB7HKzTPmKp9j6LVKeqGhLbE2LoH_BLnLldvXa7XZzFCHWzJPT328dU_isqj51Vo5sGSxXyc0XnAtyHKVhJjFMfn1lPT-CCsRmbZnUdBRsciHoKwdMT_o_Xz8An9kdwfN_bbyDhHdw7BsqBg_2zM98rXbcHHnwu3Y0W3E00oJ9PuKswDShrZG" alt="Voluntários plantando mudas em parque" class="w-full h-44 object-cover">
+            <div class="p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Meio Ambiente</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-body text-label-md" data-design-text-token="label-md">6 vagas</span>
+              </div>
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Recuperação do Manguezal</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Limpeza de margens e plantio de espécies nativas com equipe de biólogos.</p>
+              <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Instituto Maré Viva • Recife, PE</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">13/12/2026</span>
+            <a href="../oportunidades/DetalhesOportunidade.html" class="px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Inscrever-se</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0kt-iink8KJMpGFKPN9jnwkgQ3H-8Ou_sKA4FnqMlCFdY0abJW1_n6_oq2rIjc2HH9pmKOLwT9tUC8G7XbF4LQZSvG8LIFbbT7Hg_iGNyjr99zBnQsO6-qZRN8_QYFzN9U2HXm2ze39U94dlPk1ES2Td3DZ7pQ3WtyNy_ZgLNqgbpi_V52yeNjDvAlqmoJ0E3qu0FJ3ZyPmq1v4DiVBu4Tw1DCzBiOyUJ2j6VdiPX_gi4UFPN" alt="Voluntária em biblioteca comunitária" class="w-full h-44 object-cover">
+            <div class="p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-body text-label-md text-primary" data-design-text-token="label-md">Educação</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container font-body text-label-md" data-design-text-token="label-md">4 vagas</span>
+              </div>
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Oficina de Leitura Popular</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Mediação de leitura e atividades lúdicas para crianças de 7 a 11 anos.</p>
+              <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Associação Casa do Saber • Recife, PE</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">14/12/2026</span>
+            <a href="../oportunidades/DetalhesOportunidade.html" class="px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Inscrever-se</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+          <div>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5BJogq21fn-2DuULGQchaRbLrHnPTOKyPYZm-6r1q649fpKlq-zukRcLsgsq6x5IP7vjE6o1UOdKG8wV_V7tGjGnr7nlWDgc_H64Wczi1BkJForlwURLqO9PNfwGcQ6JkNamLsRtzTQFRNg22HkS00US-PqclPpYe3HxT4hYHTz46Y5xB9yKQF0rscbr0koOp6Fxf8RJeV2sGcEPAN24pBXIZBLFv342N1y_H4FVQyhaNAl-e0x4Q" alt="Voluntários montando cestas de alimentos" class="w-full h-44 object-cover">
+            <div class="p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-body text-label-md text-secondary" data-design-text-token="label-md">Segurança Alimentar</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-body text-label-md" data-design-text-token="label-md">3 vagas</span>
+              </div>
+              <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Cestas Agroecológicas</h2>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">Triagem e organização de alimentos doados para 120 famílias atendidas.</p>
+              <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Rede Mesa Solidária • Recife, PE</p>
+            </div>
+          </div>
+          <footer class="px-5 py-4 border-t border-outline-variant flex items-center justify-between gap-3">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">19/12/2026</span>
+            <a href="../oportunidades/DetalhesOportunidade.html" class="px-4 py-2 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Inscrever-se</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+    </main>
+
+    <footer class="border-t border-outline-variant bg-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-on-surface-variant">
+        <p class="font-body text-label-md" data-design-text-token="label-md">ConectaVoluntário • Ambiente do Voluntário</p>
+        <p class="font-body text-label-md" data-design-text-token="label-md">Região Metropolitana do Recife — PE</p>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

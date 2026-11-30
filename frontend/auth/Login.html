@@ -1,0 +1,213 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — ConectaVoluntário</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#006036',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C2FFD3',
+        'on-primary-container': '#00210F',
+        'secondary': '#914C0B',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEDE3',
+        'on-secondary-container': '#301400',
+        'success': '#006D3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#C2FFD3',
+        'on-success-container': '#00210F',
+        'warning': '#914C0B',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFEDE3',
+        'on-warning-container': '#301400',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#F6FBF4',
+        'on-background': '#181D19',
+        'surface': '#F6FBF4',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5EE',
+        'surface-container': '#EBEFE8',
+        'surface-container-high': '#E5E9E3',
+        'on-surface': '#181D19',
+        'on-surface-variant': '#3F4941',
+        'outline': '#6F7A70',
+        'outline-variant': '#BEC9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada Big"', 'sans-serif'],
+        'headline': ['"Radio Canada Big"', 'sans-serif'],
+        'title': ['"Radio Canada Big"', 'sans-serif'],
+        'body': ['"Red Hat Text"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col justify-between px-4 py-8" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="max-w-md w-full mx-auto flex items-center justify-center">
+      <a href="../voluntario/DashboardVoluntario.html" class="flex items-center gap-2.5 text-on-surface">
+        <span class="w-10 h-10 rounded-md bg-primary text-on-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
+        </span>
+        <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">ConectaVoluntário</span>
+      </a>
+    </header>
+
+    <main class="max-w-md w-full mx-auto my-8">
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 sm:p-8 flex flex-col gap-6">
+        <div class="flex flex-col gap-1">
+          <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Acesse sua conta</h1>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Selecione seu perfil para entrar no ambiente correspondente.</p>
+        </div>
+
+        <!-- Seletor de Perfil de Acesso -->
+        <div role="radiogroup" aria-label="Tipo de conta" class="grid grid-cols-2 gap-3">
+          <button type="button" id="btn-perfil-voluntario" aria-checked="true" role="radio" class="perfil-btn flex flex-col items-start gap-1 p-3.5 rounded-md border-2 border-primary bg-primary-container text-on-primary-container text-left transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Voluntário</span>
+          </button>
+          <button type="button" id="btn-perfil-ong" aria-checked="false" role="radio" class="perfil-btn flex flex-col items-start gap-1 p-3.5 rounded-md border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low text-left transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-on-surface-variant" aria-hidden="true">apartment</span>
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">ONG / Instituição</span>
+          </button>
+        </div>
+
+        <form id="login-form" class="flex flex-col gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="email" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">E-mail</label>
+            <input id="email" type="email" required placeholder="seu@email.com" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-primary">
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <label for="senha" class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg">Senha</label>
+              <a href="#" class="font-body text-label-md text-primary hover:underline">
+                <span data-design-text-token="label-md">Esqueci minha senha</span>
+              </a>
+            </div>
+            <input id="senha" type="password" required minlength="8" placeholder="Mínimo de 8 caracteres" class="w-full rounded bg-surface-container-lowest border border-outline-variant px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-primary">
+          </div>
+
+          <button type="submit" id="btn-entrar" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-primary text-on-primary font-body text-label-lg hover:bg-success transition-colors duration-state-change">
+            <span id="btn-entrar-label" data-design-text-token="label-lg">Entrar como voluntário</span>
+          </button>
+        </form>
+
+        <div class="pt-5 border-t border-outline-variant flex flex-col gap-3">
+          <p class="font-body text-label-md text-on-surface-variant text-center" data-design-text-token="label-md">Ainda não possui conta? Escolha seu tipo de cadastro:</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <a href="CadastroVoluntario.html" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Sou voluntário</span>
+            </a>
+            <a href="CadastroOng.html" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-surface-container-lowest border border-outline-variant text-on-surface font-body text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Sou uma ONG</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="max-w-md w-full mx-auto text-center text-on-surface-variant">
+      <p class="font-body text-label-md" data-design-text-token="label-md">ConectaVoluntário • Região Metropolitana do Recife</p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var perfil = 'voluntario';
+      var btnVol = document.getElementById('btn-perfil-voluntario');
+      var btnOng = document.getElementById('btn-perfil-ong');
+      var submitLabel = document.getElementById('btn-entrar-label');
+      var form = document.getElementById('login-form');
+
+      function selectPerfil(next) {
+        perfil = next;
+        var isVol = next === 'voluntario';
+        btnVol.setAttribute('aria-checked', isVol ? 'true' : 'false');
+        btnOng.setAttribute('aria-checked', isVol ? 'false' : 'true');
+        btnVol.className = isVol
+          ? 'perfil-btn flex flex-col items-start gap-1 p-3.5 rounded-md border-2 border-primary bg-primary-container text-on-primary-container text-left transition-colors duration-state-change'
+          : 'perfil-btn flex flex-col items-start gap-1 p-3.5 rounded-md border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low text-left transition-colors duration-state-change';
+        btnOng.className = !isVol
+          ? 'perfil-btn flex flex-col items-start gap-1 p-3.5 rounded-md border-2 border-primary bg-primary-container text-on-primary-container text-left transition-colors duration-state-change'
+          : 'perfil-btn flex flex-col items-start gap-1 p-3.5 rounded-md border border-outline-variant bg-surface-container-lowest text-on-surface hover:bg-surface-container-low text-left transition-colors duration-state-change';
+        submitLabel.textContent = isVol ? 'Entrar como voluntário' : 'Entrar no painel da ONG';
+      }
+
+      btnVol.addEventListener('click', function () { selectPerfil('voluntario'); });
+      btnOng.addEventListener('click', function () { selectPerfil('ong'); });
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        window.location.href = perfil === 'voluntario'
+          ? '../voluntario-dashboard/DashboardVoluntario.html'
+          : '../ong-painel/PainelOng.html';
+      });
+    })();
+  </script>
+
+
+</body></html>
